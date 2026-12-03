@@ -18,8 +18,8 @@ If you need assistance, have encountered a problem or would like to suggest an i
 
 When contacting us about a technical issue, please include:
 
-- Your iPhone or iPad model.
-- Your iOS or iPadOS version.
+- Your iPhone model.
+- Your iOS version.
 - The version of the app you are using.
 - A brief description of the issue.
 - A screenshot, if relevant.
@@ -40,7 +40,7 @@ Subscriptions are managed directly through Apple.
 
 To manage or cancel your subscription:
 
-1. Open Settings on your iPhone or iPad.
+1. Open Settings on your iPhone.
 2. Tap your name at the top of the screen.
 3. Select Subscriptions.
 4. Select Learn Italian – Step by Step.
@@ -74,7 +74,7 @@ Your learning data may be included in your device's backups, depending on your A
 
 Open the app's Settings and select Reset all progress.
 
-This resets your learning progress while retaining favourites, pronunciation preferences and certain app settings.
+This resets your learning progress and deletes your AI practice records while retaining favourites, pronunciation preferences and certain app settings.
 
 ### Why is pronunciation audio not working?
 
@@ -109,7 +109,7 @@ We are committed to improving the quality, accuracy and usefulness of our Italia
 
 Learn Italian is designed with privacy in mind. The app does not collect personal information, use advertising or track your activity across other apps or websites.
 
-For more information, please read our [Privacy Policy](./).
+For more information, please read our [Privacy Policy](https://andrevanschaik.github.io/learnitalian-privacy/).
 
 ## Terms of Use
 
