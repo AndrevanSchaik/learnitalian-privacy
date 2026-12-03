@@ -154,4 +154,4 @@ If you have any questions or concerns regarding this Privacy Policy, please cont
 Developer – Learn Italian – Step by Step  
 South Africa
 
-**Email:** [Support email address]
+**Email:** andrevs21@outlook.com
