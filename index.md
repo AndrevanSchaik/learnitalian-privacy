@@ -14,7 +14,7 @@ This Privacy Policy explains how information is handled when you use the App.
 
 ### 2. Personal Information
 
-The App does not collect personal information or transmit your learning data to the developer or third-party service providers.
+The App does not collect personal information or automatically transmit your learning data to the developer or third-party service providers. Any information you voluntarily share with external AI services is subject to the provisions described in Section 5 of this Privacy Policy.
 
 The App does not require registration or the creation of a user account.
 
@@ -116,9 +116,9 @@ Learning information and preferences are stored locally on your device until you
 
 You can manage your locally stored information in the following ways:
 
-- **Reset all progress:** Resets learning progress while retaining favourites, pronunciation preferences and certain app settings.
+- **Reset all progress:** Resets learning progress and deletes AI practice records while retaining favourites, pronunciation preferences and certain app settings.
 - **Delete All AI Practice Records:** Removes locally stored AI practice records.
-- **Delete the App:** Removes locally stored app data from your device. Existing device backups may retain copies of this information.
+- **Delete the App:** Permanently deleting the App, rather than offloading it, removes locally stored app data from your device. Existing device backups may retain copies of this information.
 
 Deleting the App does not automatically cancel an active subscription. Subscriptions must be managed separately through your Apple Account.
 
